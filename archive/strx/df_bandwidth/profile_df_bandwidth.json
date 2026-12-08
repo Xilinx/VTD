@@ -15,11 +15,15 @@
       "init" : {
         "stride": 4,
         "value": 0
+      },
+      "validate" : {
+        "name" : "ifm"
       }
     }
   ],
   "execution" : {
     "iterations": 10,
+    "validate": true,
     "iteration" : {
       "init" : false 
     },
