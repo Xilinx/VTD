@@ -8,12 +8,25 @@
         "stride": 4,
         "value": 3735928559
       }
+    },
+    {
+      "name" : "ofm",
+      "size" : 1073741824,
+      "init" : {
+        "stride": 4,
+        "value": 0
+      },
+      "validate" : {
+        "name" : "ifm"
+      }
     }
   ],
   "execution" : {
     "iterations": 600,
+    "validate": true,
     "iteration" : {
       "init" : false 
-    }
+    },
+    "verbose": false
   }
 }
