@@ -6,7 +6,7 @@
   "resources": {
     "buffers": [
       { "name": "ifm", "type": "input", "size": 1073741824 },
-      { "name": "ofm", "type": "input", "size": 1073741824 }
+      { "name": "ofm", "type": "output", "size": 1073741824 }
     ],
     "kernels": [
       { "name": "k1", "instance": "DPU", "ctrlcode": "df_bw.elf" }
